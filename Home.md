@@ -1,1 +1,1 @@
-![](https://github.com/kazaia/Quartz-schedule-project-with-Spring-Boot-and-MongoDB/blob/master/Images/01.png)
+# Wiki
